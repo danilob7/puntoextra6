@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elemento Opcional</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería de Imágenes</a></li>
+                <li><a href="audio.html">Audios</a></li>
+                <li><a href="videos.html">Videos</a></li>
+                <li><a href="contenido-embebido.html">Contenido Embebido</a></li>
+                <li><a href="opcional.html">Elemento Opcional</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Elemento Multimedia Opcional</h1>
+
+        <!-- GIF Animado -->
+        <section>
+            <h2>GIF Animado</h2>
+            <div class="gif-container">
+                <img src="animacion.gif" alt="GIF Animado" class="gif">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Richard Britez</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.9.4/lottie.min.js"></script>
+    <script>
+        // Cargar animación Lottie
+        var animation = lottie.loadAnimation({
+            container: document.getElementById('lottie'),
+            renderer: 'svg',
+            loop: true,
+            autoplay: true,
+            path: 'media/lottie/animacion.json' // Ruta a tu archivo JSON de Lottie
+        });
+    </script>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
